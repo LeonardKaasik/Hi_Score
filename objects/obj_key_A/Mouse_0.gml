@@ -1,0 +1,1 @@
+obj_hand.touchscreen_button_A=1;
